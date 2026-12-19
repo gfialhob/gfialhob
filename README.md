@@ -1,36 +1,34 @@
 <p align="center">
   <img src="assets/whoami.svg" width="100%" alt="Executando whoami com apresentação de Gabriel Fialho" />
-  <br />
-  <a href="https://www.linkedin.com/in/gfialhob/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.credly.com/badges/404aa3e4-a8bb-4501-9f25-c013b6565c14">
-    <img src="https://img.shields.io/badge/AWS%20Certified%20Cloud%20Practitioner-222F3E?style=for-the-badge" alt="Badge AWS Certified Cloud Practitioner" />
-  </a>
 </p>
-
+<br/>
 <p align="center">
   <img src="assets/title_alvo.svg" width="100%" alt="Título Alvo" />
-  <img src="assets/alvo.svg" width="100%" alt="Terminal exibindo alvo.txt" />
-</p>
-
-<p align="center">
-  <img src="assets/title_habilidades.svg" width="100%" alt="Título Habilidades" />
+  <p><strong>Em busca de:</strong> primeira oportunidade em tecnologia (remoto ou híbrido) como <strong>Desenvolvedor Front-End Jr</strong>, <strong>Suporte Tecnico Jr</strong> ou <strong>Analista de Infraestrutura/Cloud</strong>.</p>
+  <p><strong>Estudando agora:</strong> Linux, Java, JavaScript, Python e serviços AWS.</p>
+  <br/>
+  <a href="https://www.credly.com/badges/404aa3e4-a8bb-4501-9f25-c013b6565c14">
+    <img src="assets/aws-certified-cloud-practitioner.png" width="102" alt="AWS Certified Cloud Practitioner - Verificável no Credly"/>
+  </a>
+  <a href="https://www.credly.com/badges/814fbbb8-8148-4eb2-a165-16e1c017ed0d">
+    <img src="assets/aws-certified-developer-associate.png" width="102" alt="AWS Certified Developer - Associate - Verificável no Credly"/>
+  </a>
 </p>
 
 <div>
+<p align="center">
+  <img src="assets/title_habilidades.svg" width="100%" alt="Título Habilidades" />
+</p>
   <p>Só o que eu uso e estudo:</p>
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,aws,arch,java,py&theme=dark" alt="Ícones de HTML, CSS, JavaScript, Git, GitHub, AWS, Arch Linux, Java e Python" />
 </div>
 
-<br />
-
-<p align="center">
-  <img src="assets/title_projetos.svg" width="100%" alt="Título Projetos" />
-  <img src="assets/projetos.svg" width="100%" alt="Terminal listando os diretórios ozurac/ e em-construcao/" />
-</p>
+<br/>
 
 <div>
+  <p align="center">
+    <img src="assets/title_projetos.svg" width="100%" alt="Título Projetos" />
+  </p>
   <p>
     <strong><a href="https://marketplace.visualstudio.com/items?itemName=gb-bittencourt.ozurac">Ozurac</a></strong>
     (<a href="https://github.com/gfialhob/Ozurac">código</a>):
@@ -40,27 +38,34 @@
     <strong>Em construção:</strong> script em Python ou Bash para automatizar rotinas de manutenção em Linux.
   </p>
 </div>
-
-<br />
-
+<br/>
 <p align="center">
   <img src="assets/title_historico.svg" width="100%" alt="Título Histórico" />
-  <img src="assets/historico.svg" width="100%" alt="Terminal exibindo historico.log com experiências profissionais" />
+  <p><strong>Unimed Araruama, Auxiliar Administrativo (desde 2022):</strong> acompanho de 300 a 800 solicitações de procedimentos por semana e dou suporte a médicos, clínicas e hospitais. Criei por conta própria uma planilha de controle de processos (status, data de solicitação e de finalização) e compartilhei com a equipe.
+  </p>
+  <p><strong>Script de impressoras:</strong> automatizei a busca de impressoras na rede e a instalação de drivers em máquinas novas. O que levava vários minutos por computador passou a levar segundos.</p>
+  <p><strong>Freelas de manutenção:</strong> lentidão do sistema, erros de software, otimização, instalação de programas e formatação.</p>
+  <p><strong>Antes:</strong> Prevenção de Perdas (Grupo Alvorada), com redução de 20% a 50% das perdas mensais, e Auxiliar Administrativo (Rio de Janeiro Refresco).</p>
 </p>
-
-<br />
-
+<br/>
 <p align="center">
   <img src="assets/title_metodo.svg" width="100%" alt="Título Método" />
-  <img src="assets/metodo.svg" width="100%" alt="Terminal executando o comando ./cacada --alvo bug" />
+  <p><i>bug avistado, caçada iniciada...</i></p>
+  <p><strong>Resolução metódica:</strong> reproduzo o erro, leio a mensagem, testo uma hipótese por vez e, se empacar, peço ajuda levando o que já tentei.</p>
+  <p><strong>Iniciativa:</strong> vejo um processo lento ou sem controle e crio a solução sem ninguém pedir.</p>
+  <p><strong>Aprendizado na prática:</strong> estou aprendendo Arch Linux do zero, errando, tentando de novo e consultando a documentação.</p>
+  <p><strong>Time:</strong> compartilho o que crio e sou quem os colegas procuram quando algo não funciona.</p>
 </p>
 
 <br />
 
 <p align="center">
   <img src="assets/title_curiosidades.svg" width="100%" alt="Título Curiosidades" />
-  <img src="assets/curiosidades.svg" width="100%" alt="Terminal exibindo curiosidades.txt" />
-</p>
+  
+  - Leio desenvolvimento pessoal e filosofia (Epicteto, Marco Aurélio, Sêneca e Salomão) e admiro sabedoria e liderança.
+  - Valorant nos fins de semana livres, desde 2020.
+  - Música clássica e instrumental, notícias relevantes e a retomada da atividade física.
+</>
 
 <br />
 
@@ -69,10 +74,8 @@
 </p>
 
 <div>
-  <p>LinkedIn: <a href="https://linkedin.com/in/gfialhob">linkedin.com/in/gfialhob</a></p>
+  <a href="https://www.linkedin.com/in/gfialhob/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <p>Tem um bug, uma vaga ou uma ideia? Me chama por lá.</p>
 </div>
-
-<p align="center">
-  <img src="assets/contato.svg" width="100%" alt="Prompt de terminal aguardando comando" />
-</p>
